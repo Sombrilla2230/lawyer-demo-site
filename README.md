@@ -6,6 +6,7 @@ A plain HTML demo website for a fictional Sydney law firm, plus a `/pitch/` page
 - `public/pitch/index.html`: the sales page (noindexed). Buttons email or call Jenny.
 - Hosted on Netlify (see `netlify.toml`, no build step). Push to `main` and Netlify redeploys.
 - The enquiry form uses Netlify Forms (`data-netlify="true"`); submissions appear under the Netlify project's Forms tab.
+- Netlify project: lawyer-demo-site-vpxg (form detection enabled 3 Dec 2026).
 
 ## Rebrand it for a real firm
 
